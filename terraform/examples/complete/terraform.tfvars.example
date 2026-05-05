@@ -1,0 +1,6 @@
+# Copy this file to terraform.tfvars and fill in your values.
+
+consumer_principal_arns = ["arn:aws:iam::111122223333:role/my-workload-role"]
+vpc_id                  = "vpc-0abc123"
+vpc_cidr                = "10.0.0.0/16"
+subnet_ids              = ["subnet-0aaa", "subnet-0bbb"]
